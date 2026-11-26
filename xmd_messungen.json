@@ -1,0 +1,4944 @@
+{
+ "brechen": {
+  "2x4": {
+   "bahnen": 1,
+   "bahngroessen": [
+    4
+   ],
+   "beispiel_ohne": [
+    [
+     "MTVV/TTTV",
+     true
+    ],
+    [
+     "TTTV/MTVV",
+     true
+    ],
+    [
+     "VVTM/VTTT",
+     true
+    ],
+    [
+     "VTTT/VVTM",
+     true
+    ]
+   ],
+   "gruppe": 4,
+   "knoten": 12,
+   "loesungen": 4,
+   "optionen": 24,
+   "symmetrien": [
+    "Identität",
+    "oben und unten gespiegelt",
+    "links und rechts gespiegelt",
+    "um 180° gedreht"
+   ],
+   "teile": {
+    "M": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "MTVV/TTTV",
+        true
+       ],
+       [
+        "TTTV/MTVV",
+        true
+       ],
+       [
+        "VVTM/VTTT",
+        true
+       ],
+       [
+        "VTTT/VVTM",
+        true
+       ]
+      ],
+      "knoten": 12,
+      "loesungen": 4,
+      "optionen": 24,
+      "treffer": [
+       [
+        4,
+        1
+       ]
+      ]
+     },
+     "lagen": 1,
+     "legungen": 8,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "MTVV/TTTV",
+        true
+       ],
+       [
+        "TTTV/MTVV",
+        false
+       ],
+       [
+        "VVTM/VTTT",
+        false
+       ],
+       [
+        "VTTT/VVTM",
+        false
+       ]
+      ],
+      "knoten": 6,
+      "loesungen": 1,
+      "optionen": 18,
+      "treffer": [
+       [
+        1,
+        1
+       ]
+      ]
+     }
+    },
+    "T": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "MTVV/TTTV",
+        false
+       ],
+       [
+        "TTTV/MTVV",
+        true
+       ],
+       [
+        "VVTM/VTTT",
+        false
+       ],
+       [
+        "VTTT/VVTM",
+        true
+       ]
+      ],
+      "knoten": 6,
+      "loesungen": 2,
+      "optionen": 22,
+      "treffer": [
+       [
+        2,
+        1
+       ]
+      ]
+     },
+     "lagen": 2,
+     "legungen": 4,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "MTVV/TTTV",
+        false
+       ],
+       [
+        "TTTV/MTVV",
+        true
+       ],
+       [
+        "VVTM/VTTT",
+        false
+       ],
+       [
+        "VTTT/VVTM",
+        false
+       ]
+      ],
+      "knoten": 3,
+      "loesungen": 1,
+      "optionen": 21,
+      "treffer": [
+       [
+        1,
+        1
+       ]
+      ]
+     }
+    },
+    "V": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "MTVV/TTTV",
+        false
+       ],
+       [
+        "TTTV/MTVV",
+        false
+       ],
+       [
+        "VVTM/VTTT",
+        true
+       ],
+       [
+        "VTTT/VVTM",
+        false
+       ]
+      ],
+      "knoten": 6,
+      "loesungen": 1,
+      "optionen": 15,
+      "treffer": [
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 12,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "MTVV/TTTV",
+        false
+       ],
+       [
+        "TTTV/MTVV",
+        false
+       ],
+       [
+        "VVTM/VTTT",
+        true
+       ],
+       [
+        "VTTT/VVTM",
+        false
+       ]
+      ],
+      "knoten": 4,
+      "loesungen": 1,
+      "optionen": 15,
+      "treffer": [
+       [
+        1,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "x_regeln": {}
+  },
+  "3x20": {
+   "bahnen": 2,
+   "bahngroessen": [
+    4
+   ],
+   "beispiel_ohne": [
+    [
+     "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+     true
+    ],
+    [
+     "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+     true
+    ],
+    [
+     "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+     true
+    ],
+    [
+     "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+     true
+    ]
+   ],
+   "gruppe": 4,
+   "knoten": 32575,
+   "loesungen": 8,
+   "optionen": 1236,
+   "symmetrien": [
+    "Identität",
+    "oben und unten gespiegelt",
+    "links und rechts gespiegelt",
+    "um 180° gedreht"
+   ],
+   "teile": {
+    "F": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 12624,
+      "loesungen": 0,
+      "optionen": 1110,
+      "treffer": [
+       [
+        0,
+        2
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 144,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        true
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 15763,
+      "loesungen": 2,
+      "optionen": 1128,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    },
+    "I": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        true
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        true
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        true
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        true
+       ]
+      ],
+      "knoten": 32575,
+      "loesungen": 8,
+      "optionen": 1236,
+      "treffer": [
+       [
+        4,
+        2
+       ]
+      ]
+     },
+     "lagen": 1,
+     "legungen": 48,
+     "selbstsymmetrisch": 16,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        true
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 14091,
+      "loesungen": 2,
+      "optionen": 1204,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    },
+    "L": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        true
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 14682,
+      "loesungen": 2,
+      "optionen": 1134,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 136,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        true
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 11017,
+      "loesungen": 2,
+      "optionen": 1134,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    },
+    "N": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        true
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 11519,
+      "loesungen": 2,
+      "optionen": 1134,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 136,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        true
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 10131,
+      "loesungen": 2,
+      "optionen": 1134,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    },
+    "P": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        true
+       ]
+      ],
+      "knoten": 9907,
+      "loesungen": 2,
+      "optionen": 1052,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 220,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        true
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 9913,
+      "loesungen": 2,
+      "optionen": 1071,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    },
+    "T": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        true
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        true
+       ]
+      ],
+      "knoten": 18597,
+      "loesungen": 4,
+      "optionen": 1182,
+      "treffer": [
+       [
+        2,
+        2
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 72,
+     "selbstsymmetrisch": 36,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        true
+       ]
+      ],
+      "knoten": 14486,
+      "loesungen": 2,
+      "optionen": 1191,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    },
+    "U": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 6740,
+      "loesungen": 0,
+      "optionen": 1162,
+      "treffer": [
+       [
+        0,
+        2
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 110,
+     "selbstsymmetrisch": 38,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        true
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        true
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 17910,
+      "loesungen": 4,
+      "optionen": 1163,
+      "treffer": [
+       [
+        2,
+        2
+       ]
+      ]
+     }
+    },
+    "V": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        true
+       ]
+      ],
+      "knoten": 21802,
+      "loesungen": 2,
+      "optionen": 1182,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 72,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        true
+       ]
+      ],
+      "knoten": 21885,
+      "loesungen": 2,
+      "optionen": 1182,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    },
+    "W": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        true
+       ]
+      ],
+      "knoten": 22630,
+      "loesungen": 2,
+      "optionen": 1182,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 72,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        true
+       ]
+      ],
+      "knoten": 22380,
+      "loesungen": 2,
+      "optionen": 1182,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    },
+    "X": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        true
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        true
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        true
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        true
+       ]
+      ],
+      "knoten": 32575,
+      "loesungen": 8,
+      "optionen": 1236,
+      "treffer": [
+       [
+        4,
+        2
+       ]
+      ]
+     },
+     "lagen": 1,
+     "legungen": 18,
+     "selbstsymmetrisch": 18,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        true
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        true
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 15094,
+      "loesungen": 4,
+      "optionen": 1227,
+      "treffer": [
+       [
+        2,
+        2
+       ]
+      ]
+     }
+    },
+    "Y": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        true
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 11024,
+      "loesungen": 2,
+      "optionen": 1134,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 136,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        true
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 9739,
+      "loesungen": 2,
+      "optionen": 1134,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    },
+    "Z": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        false
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 20472,
+      "loesungen": 0,
+      "optionen": 1182,
+      "treffer": [
+       [
+        0,
+        2
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 72,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+        false
+       ],
+       [
+        "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+        false
+       ],
+       [
+        "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+        true
+       ],
+       [
+        "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+        false
+       ]
+      ],
+      "knoten": 10823,
+      "loesungen": 2,
+      "optionen": 1182,
+      "treffer": [
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    }
+   },
+   "x_regeln": {
+    "viertel": {
+     "bedingung": false,
+     "beispiel": [
+      [
+       "UUXIIIIINNNFTWYYYYZV/UXXXPPLNNFFFTWWYZZZV/UUXPPPLLLLFTTTWWZVVV",
+       true
+      ],
+      [
+       "UUXPPPLLLLFTTTWWZVVV/UXXXPPLNNFFFTWWYZZZV/UUXIIIIINNNFTWYYYYZV",
+       true
+      ],
+      [
+       "VZYYYYWTFNNNIIIIIXUU/VZZZYWWTFFFNNLPPXXXU/VVVZWWTTTFLLLLPPPXUU",
+       false
+      ],
+      [
+       "VVVZWWTTTFLLLLPPPXUU/VZZZYWWTFFFNNLPPXXXU/VZYYYYWTFNNNIIIIIXUU",
+       false
+      ]
+     ],
+     "knoten": 15094,
+     "loesungen": 4,
+     "optionen": 1227,
+     "treffer": [
+      [
+       2,
+       2
+      ]
+     ]
+    }
+   }
+  },
+  "4x15": {
+   "bahnen": 368,
+   "bahngroessen": [
+    4
+   ],
+   "beispiel_ohne": [
+    [
+     "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+     true
+    ],
+    [
+     "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+     true
+    ],
+    [
+     "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+     true
+    ],
+    [
+     "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+     true
+    ]
+   ],
+   "gruppe": 4,
+   "knoten": 845437,
+   "loesungen": 1472,
+   "optionen": 1696,
+   "symmetrien": [
+    "Identität",
+    "oben und unten gespiegelt",
+    "links und rechts gespiegelt",
+    "um 180° gedreht"
+   ],
+   "teile": {
+    "F": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLXNNNIIIIIFTTT/LXXXPNNWWZFFFTV/LUXUPPWWYZZZFTV/LUUUPPWYYYYZVVV",
+        false
+       ],
+       [
+        "LUUUPPWYYYYZVVV/LUXUPPWWYZZZFTV/LXXXPNNWWZFFFTV/LLXNNNIIIIIFTTT",
+        false
+       ],
+       [
+        "TTTFIIIIINNNXLL/VTFFFZWWNNPXXXL/VTFZZZYWWPPUXUL/VVVZYYYYWPPUUUL",
+        false
+       ],
+       [
+        "VVVZYYYYWPPUUUL/VTFZZZYWWPPUXUL/VTFFFZWWNNPXXXL/TTTFIIIIINNNXLL",
+        false
+       ]
+      ],
+      "knoten": 257542,
+      "loesungen": 248,
+      "optionen": 1514,
+      "treffer": [
+       [
+        0,
+        120
+       ],
+       [
+        1,
+        248
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 208,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        true
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        false
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        false
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        false
+       ]
+      ],
+      "knoten": 322416,
+      "loesungen": 368,
+      "optionen": 1540,
+      "treffer": [
+       [
+        1,
+        368
+       ]
+      ]
+     }
+    },
+    "I": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       0,
+       9
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        true
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        true
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        true
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        true
+       ]
+      ],
+      "knoten": 845437,
+      "loesungen": 1472,
+      "optionen": 1696,
+      "treffer": [
+       [
+        4,
+        368
+       ]
+      ]
+     },
+     "lagen": 1,
+     "legungen": 44,
+     "selbstsymmetrisch": 4,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLXFFIIIIIWZVVV/LXXXFFTTTWWZZZV/LUXUFPPTWWNNYZV/LUUUPPPTNNNYYYY",
+        true
+       ],
+       [
+        "LUUUPPPTNNNYYYY/LUXUFPPTWWNNYZV/LXXXFFTTTWWZZZV/LLXFFIIIIIWZVVV",
+        false
+       ],
+       [
+        "VVVZWIIIIIFFXLL/VZZZWWTTTFFXXXL/VZYNNWWTPPFUXUL/YYYYNNNTPPPUUUL",
+        true
+       ],
+       [
+        "YYYYNNNTPPPUUUL/VZYNNWWTPPFUXUL/VZZZWWTTTFFXXXL/VVVZWIIIIIFFXLL",
+        false
+       ]
+      ],
+      "knoten": 253236,
+      "loesungen": 424,
+      "optionen": 1664,
+      "treffer": [
+       [
+        1,
+        312
+       ],
+       [
+        2,
+        56
+       ]
+      ]
+     }
+    },
+    "L": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        false
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        false
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        false
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        false
+       ]
+      ],
+      "knoten": 240751,
+      "loesungen": 259,
+      "optionen": 1532,
+      "treffer": [
+       [
+        0,
+        109
+       ],
+       [
+        1,
+        259
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 200,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        true
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        false
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        false
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        false
+       ]
+      ],
+      "knoten": 260952,
+      "loesungen": 368,
+      "optionen": 1546,
+      "treffer": [
+       [
+        1,
+        368
+       ]
+      ]
+     }
+    },
+    "N": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLXFFIIIIIWNVVV/LXXXFFTTTWWNZZV/LUXUFPPTWWYNNZV/LUUUPPPTYYYYNZZ",
+        false
+       ],
+       [
+        "LUUUPPPTYYYYNZZ/LUXUFPPTWWYNNZV/LXXXFFTTTWWNZZV/LLXFFIIIIIWNVVV",
+        false
+       ],
+       [
+        "VVVNWIIIIIFFXLL/VZZNWWTTTFFXXXL/VZNNYWWTPPFUXUL/ZZNYYYYTPPPUUUL",
+        false
+       ],
+       [
+        "ZZNYYYYTPPPUUUL/VZNNYWWTPPFUXUL/VZZNWWTTTFFXXXL/VVVNWIIIIIFFXLL",
+        false
+       ]
+      ],
+      "knoten": 328993,
+      "loesungen": 318,
+      "optionen": 1532,
+      "treffer": [
+       [
+        0,
+        50
+       ],
+       [
+        1,
+        318
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 200,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        false
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        true
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        false
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        false
+       ]
+      ],
+      "knoten": 300737,
+      "loesungen": 368,
+      "optionen": 1546,
+      "treffer": [
+       [
+        1,
+        368
+       ]
+      ]
+     }
+    },
+    "P": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLXFFIIIIINNVVV/LXXXFFWZZPTNNNV/LUXUFWWZPPTTTYV/LUUUWWZZPPTYYYY",
+        false
+       ],
+       [
+        "LUUUWWZZPPTYYYY/LUXUFWWZPPTTTYV/LXXXFFWZZPTNNNV/LLXFFIIIIINNVVV",
+        false
+       ],
+       [
+        "VVVNNIIIIIFFXLL/VNNNTPZZWFFXXXL/VYTTTPPZWWFUXUL/YYYYTPPZZWWUUUL",
+        false
+       ],
+       [
+        "YYYYTPPZZWWUUUL/VYTTTPPZWWFUXUL/VNNNTPZZWFFXXXL/VVVNNIIIIIFFXLL",
+        false
+       ]
+      ],
+      "knoten": 274159,
+      "loesungen": 227,
+      "optionen": 1467,
+      "treffer": [
+       [
+        0,
+        141
+       ],
+       [
+        1,
+        227
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 268,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        true
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        false
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        false
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        false
+       ]
+      ],
+      "knoten": 278404,
+      "loesungen": 368,
+      "optionen": 1495,
+      "treffer": [
+       [
+        1,
+        368
+       ]
+      ]
+     }
+    },
+    "T": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       1,
+       7
+      ],
+      [
+       2,
+       7
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        true
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        false
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        true
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        false
+       ]
+      ],
+      "knoten": 378317,
+      "loesungen": 558,
+      "optionen": 1618,
+      "treffer": [
+       [
+        0,
+        89
+       ],
+       [
+        2,
+        279
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 104,
+     "selbstsymmetrisch": 4,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLXFFIIIIIWZVVV/LXXXFFTTTWWZZZV/LUXUFPPTWWNNYZV/LUUUPPPTNNNYYYY",
+        false
+       ],
+       [
+        "LUUUPPPTNNNYYYY/LUXUFPPTWWNNYZV/LXXXFFTTTWWZZZV/LLXFFIIIIIWZVVV",
+        true
+       ],
+       [
+        "VVVZWIIIIIFFXLL/VZZZWWTTTFFXXXL/VZYNNWWTPPFUXUL/YYYYNNNTPPPUUUL",
+        false
+       ],
+       [
+        "YYYYNNNTPPPUUUL/VZYNNWWTPPFUXUL/VZZZWWTTTFFXXXL/VVVZWIIIIIFFXLL",
+        true
+       ]
+      ],
+      "knoten": 270508,
+      "loesungen": 427,
+      "optionen": 1619,
+      "treffer": [
+       [
+        1,
+        309
+       ],
+       [
+        2,
+        59
+       ]
+      ]
+     }
+    },
+    "U": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       0,
+       6
+      ],
+      [
+       0,
+       7
+      ],
+      [
+       0,
+       8
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       8
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        false
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        true
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        false
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        true
+       ]
+      ],
+      "knoten": 306856,
+      "loesungen": 302,
+      "optionen": 1601,
+      "treffer": [
+       [
+        0,
+        217
+       ],
+       [
+        2,
+        151
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 134,
+     "selbstsymmetrisch": 6,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFYYYYTTTNNNPPP/VFFXYZZTNNWWPPL/VFXXXZUTUWWLLLL/VVVXZZUUUWIIIII",
+        false
+       ],
+       [
+        "VVVXZZUUUWIIIII/VFXXXZUTUWWLLLL/VFFXYZZTNNWWPPL/FFYYYYTTTNNNPPP",
+        true
+       ],
+       [
+        "PPPNNNTTTYYYYFF/LPPWWNNTZZYXFFV/LLLLWWUTUZXXXFV/IIIIIWUUUZZXVVV",
+        false
+       ],
+       [
+        "IIIIIWUUUZZXVVV/LLLLWWUTUZXXXFV/LPPWWNNTZZYXFFV/PPPNNNTTTYYYYFF",
+        true
+       ]
+      ],
+      "knoten": 277149,
+      "loesungen": 402,
+      "optionen": 1597,
+      "treffer": [
+       [
+        1,
+        334
+       ],
+       [
+        2,
+        34
+       ]
+      ]
+     }
+    },
+    "V": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        false
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        false
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        false
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        true
+       ]
+      ],
+      "knoten": 380445,
+      "loesungen": 368,
+      "optionen": 1618,
+      "treffer": [
+       [
+        1,
+        368
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 104,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        false
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        false
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        false
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        true
+       ]
+      ],
+      "knoten": 376447,
+      "loesungen": 368,
+      "optionen": 1618,
+      "treffer": [
+       [
+        1,
+        368
+       ]
+      ]
+     }
+    },
+    "W": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        true
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        false
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        false
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        false
+       ]
+      ],
+      "knoten": 261967,
+      "loesungen": 368,
+      "optionen": 1618,
+      "treffer": [
+       [
+        1,
+        368
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 104,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        false
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        false
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        false
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        true
+       ]
+      ],
+      "knoten": 257297,
+      "loesungen": 368,
+      "optionen": 1618,
+      "treffer": [
+       [
+        1,
+        368
+       ]
+      ]
+     }
+    },
+    "X": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       0,
+       7
+      ],
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       7
+      ],
+      [
+       1,
+       8
+      ],
+      [
+       2,
+       7
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        true
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        true
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        true
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        true
+       ]
+      ],
+      "knoten": 845437,
+      "loesungen": 1472,
+      "optionen": 1696,
+      "treffer": [
+       [
+        4,
+        368
+       ]
+      ]
+     },
+     "lagen": 1,
+     "legungen": 26,
+     "selbstsymmetrisch": 2,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "PPPUUFFXYYYYVVV/TPPUFFXXXYWWZZV/TTTUUFLXNNNWWZV/TIIIIILLLLNNWZZ",
+        true
+       ],
+       [
+        "TIIIIILLLLNNWZZ/TTTUUFLXNNNWWZV/TPPUFFXXXYWWZZV/PPPUUFFXYYYYVVV",
+        false
+       ],
+       [
+        "VVVYYYYXFFUUPPP/VZZWWYXXXFFUPPT/VZWWNNNXLFUUTTT/ZZWNNLLLLIIIIIT",
+        true
+       ],
+       [
+        "ZZWNNLLLLIIIIIT/VZWWNNNXLFUUTTT/VZZWWYXXXFFUPPT/VVVYYYYXFFUUPPP",
+        false
+       ]
+      ],
+      "knoten": 236526,
+      "loesungen": 402,
+      "optionen": 1677,
+      "treffer": [
+       [
+        1,
+        334
+       ],
+       [
+        2,
+        34
+       ]
+      ]
+     }
+    },
+    "Y": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFNNNLLLLZZPUUY/VFFXNNWTLZPPUYY/VFXXXWWTZZPPUUY/VVVXWWTTTIIIIIY",
+        false
+       ],
+       [
+        "VVVXWWTTTIIIIIY/VFXXXWWTZZPPUUY/VFFXNNWTLZPPUYY/FFNNNLLLLZZPUUY",
+        false
+       ],
+       [
+        "YUUPZZLLLLNNNFF/YYUPPZLTWNNXFFV/YUUPPZZTWWXXXFV/YIIIIITTTWWXVVV",
+        false
+       ],
+       [
+        "YIIIIITTTWWXVVV/YUUPPZZTWWXXXFV/YYUPPZLTWNNXFFV/YUUPZZLLLLNNNFF",
+        false
+       ]
+      ],
+      "knoten": 277297,
+      "loesungen": 343,
+      "optionen": 1532,
+      "treffer": [
+       [
+        0,
+        25
+       ],
+       [
+        1,
+        343
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 200,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        false
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        false
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        false
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        true
+       ]
+      ],
+      "knoten": 253572,
+      "loesungen": 368,
+      "optionen": 1546,
+      "treffer": [
+       [
+        1,
+        368
+       ]
+      ]
+     }
+    },
+    "Z": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        false
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        true
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        true
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        false
+       ]
+      ],
+      "knoten": 422425,
+      "loesungen": 486,
+      "optionen": 1618,
+      "treffer": [
+       [
+        0,
+        125
+       ],
+       [
+        2,
+        243
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 104,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLXFFPPPIIIIIZZ/LXXXFFPPWWTTTZV/LUXUFNNNYWWTZZV/LUUUNNYYYYWTVVV",
+        false
+       ],
+       [
+        "LUUUNNYYYYWTVVV/LUXUFNNNYWWTZZV/LXXXFFPPWWTTTZV/LLXFFPPPIIIIIZZ",
+        false
+       ],
+       [
+        "ZZIIIIIPPPFFXLL/VZTTTWWPPFFXXXL/VZZTWWYNNNFUXUL/VVVTWYYYYNNUUUL",
+        true
+       ],
+       [
+        "VVVTWYYYYNNUUUL/VZZTWWYNNNFUXUL/VZTTTWWPPFFXXXL/ZZIIIIIPPPFFXLL",
+        false
+       ]
+      ],
+      "knoten": 269862,
+      "loesungen": 368,
+      "optionen": 1618,
+      "treffer": [
+       [
+        1,
+        368
+       ]
+      ]
+     }
+    }
+   },
+   "x_regeln": {
+    "viertel": {
+     "bedingung": false,
+     "beispiel": [
+      [
+       "PPPUUFFXYYYYVVV/TPPUFFXXXYWWZZV/TTTUUFLXNNNWWZV/TIIIIILLLLNNWZZ",
+       true
+      ],
+      [
+       "TIIIIILLLLNNWZZ/TTTUUFLXNNNWWZV/TPPUFFXXXYWWZZV/PPPUUFFXYYYYVVV",
+       false
+      ],
+      [
+       "VVVYYYYXFFUUPPP/VZZWWYXXXFFUPPT/VZWWNNNXLFUUTTT/ZZWNNLLLLIIIIIT",
+       true
+      ],
+      [
+       "ZZWNNLLLLIIIIIT/VZWWNNNXLFUUTTT/VZZWWYXXXFFUPPT/VVVYYYYXFFUUPPP",
+       false
+      ]
+     ],
+     "knoten": 236526,
+     "loesungen": 402,
+     "optionen": 1677,
+     "treffer": [
+      [
+       1,
+       334
+      ],
+      [
+       2,
+       34
+      ]
+     ]
+    }
+   }
+  },
+  "5x12": {
+   "bahnen": 1010,
+   "bahngroessen": [
+    4
+   ],
+   "beispiel_ohne": [
+    [
+     "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+     true
+    ],
+    [
+     "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+     true
+    ],
+    [
+     "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+     true
+    ],
+    [
+     "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+     true
+    ]
+   ],
+   "gruppe": 4,
+   "knoten": 2257139,
+   "loesungen": 4040,
+   "optionen": 1936,
+   "symmetrien": [
+    "Identität",
+    "oben und unten gespiegelt",
+    "links und rechts gespiegelt",
+    "um 180° gedreht"
+   ],
+   "teile": {
+    "F": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "IIIIINNNVVVZ/LUUUNNWWVZZZ/LUXUTWWFVZPP/LXXXTWFFFYPP/LLXTTTFYYYYP",
+        false
+       ],
+       [
+        "LLXTTTFYYYYP/LXXXTWFFFYPP/LUXUTWWFVZPP/LUUUNNWWVZZZ/IIIIINNNVVVZ",
+        false
+       ],
+       [
+        "ZVVVNNNIIIII/ZZZVWWNNUUUL/PPZVFWWTUXUL/PPYFFFWTXXXL/PYYYYFTTTXLL",
+        false
+       ],
+       [
+        "PYYYYFTTTXLL/PPYFFFWTXXXL/PPZVFWWTUXUL/ZZZVWWNNUUUL/ZVVVNNNIIIII",
+        false
+       ]
+      ],
+      "knoten": 604387,
+      "loesungen": 758,
+      "optionen": 1726,
+      "treffer": [
+       [
+        0,
+        252
+       ],
+       [
+        1,
+        758
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 240,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        true
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        false
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        false
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        false
+       ]
+      ],
+      "knoten": 788747,
+      "loesungen": 1010,
+      "optionen": 1756,
+      "treffer": [
+       [
+        1,
+        1010
+       ]
+      ]
+     }
+    },
+    "I": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       4,
+       0
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        true
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        true
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        true
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        true
+       ]
+      ],
+      "knoten": 1848318,
+      "loesungen": 3144,
+      "optionen": 1924,
+      "treffer": [
+       [
+        0,
+        224
+       ],
+       [
+        4,
+        786
+       ]
+      ]
+     },
+     "lagen": 2,
+     "legungen": 52,
+     "selbstsymmetrisch": 20,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFTTTNNNPPPI/LFFTUUUNNPPI/LFXTUWUZVVVI/LXXXWWYZZZVI/LLXWWYYYYZVI",
+        false
+       ],
+       [
+        "LLXWWYYYYZVI/LXXXWWYZZZVI/LFXTUWUZVVVI/LFFTUUUNNPPI/FFTTTNNNPPPI",
+        false
+       ],
+       [
+        "IPPPNNNTTTFF/IPPNNUUUTFFL/IVVVZUWUTXFL/IVZZZYWWXXXL/IVZYYYYWWXLL",
+        true
+       ],
+       [
+        "IVZYYYYWWXLL/IVZZZYWWXXXL/IVVVZUWUTXFL/IPPNNUUUTFFL/IPPPNNNTTTFF",
+        true
+       ]
+      ],
+      "knoten": 846038,
+      "loesungen": 1234,
+      "optionen": 1902,
+      "treffer": [
+       [
+        1,
+        786
+       ],
+       [
+        2,
+        224
+       ]
+      ]
+     }
+    },
+    "L": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        false
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        false
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        false
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        false
+       ]
+      ],
+      "knoten": 537525,
+      "loesungen": 663,
+      "optionen": 1740,
+      "treffer": [
+       [
+        0,
+        347
+       ],
+       [
+        1,
+        663
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 232,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        false
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        true
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        false
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        false
+       ]
+      ],
+      "knoten": 663217,
+      "loesungen": 1010,
+      "optionen": 1762,
+      "treffer": [
+       [
+        1,
+        1010
+       ]
+      ]
+     }
+    },
+    "N": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFYYYYWWVVVI/LFFYTTTWWNVI/LFXUUTZZWNVI/LXXXUTZPPNNI/LLXUUZZPPPNI",
+        false
+       ],
+       [
+        "LLXUUZZPPPNI/LXXXUTZPPNNI/LFXUUTZZWNVI/LFFYTTTWWNVI/FFYYYYWWVVVI",
+        false
+       ],
+       [
+        "IVVVWWYYYYFF/IVNWWTTTYFFL/IVNWZZTUUXFL/INNPPZTUXXXL/INPPPZZUUXLL",
+        false
+       ],
+       [
+        "INPPPZZUUXLL/INNPPZTUXXXL/IVNWZZTUUXFL/IVNWWTTTYFFL/IVVVWWYYYYFF",
+        false
+       ]
+      ],
+      "knoten": 635400,
+      "loesungen": 741,
+      "optionen": 1740,
+      "treffer": [
+       [
+        0,
+        269
+       ],
+       [
+        1,
+        741
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 232,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        false
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        false
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        true
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        false
+       ]
+      ],
+      "knoten": 735595,
+      "loesungen": 1010,
+      "optionen": 1762,
+      "treffer": [
+       [
+        1,
+        1010
+       ]
+      ]
+     }
+    },
+    "P": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFNNVVVYYYYZ/LFFNNNVWYZZZ/LFXUUTVWWZPP/LXXXUTTTWWPP/LLXUUTIIIIIP",
+        false
+       ],
+       [
+        "LLXUUTIIIIIP/LXXXUTTTWWPP/LFXUUTVWWZPP/LFFNNNVWYZZZ/FFNNVVVYYYYZ",
+        false
+       ],
+       [
+        "ZYYYYVVVNNFF/ZZZYWVNNNFFL/PPZWWVTUUXFL/PPWWTTTUXXXL/PIIIIITUUXLL",
+        false
+       ],
+       [
+        "PIIIIITUUXLL/PPWWTTTUXXXL/PPZWWVTUUXFL/ZZZYWVNNNFFL/ZYYYYVVVNNFF",
+        false
+       ]
+      ],
+      "knoten": 642967,
+      "loesungen": 759,
+      "optionen": 1684,
+      "treffer": [
+       [
+        0,
+        251
+       ],
+       [
+        1,
+        759
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 292,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        false
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        false
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        false
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        true
+       ]
+      ],
+      "knoten": 655964,
+      "loesungen": 1010,
+      "optionen": 1717,
+      "treffer": [
+       [
+        1,
+        1010
+       ]
+      ]
+     }
+    },
+    "T": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        false
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        true
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        false
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        true
+       ]
+      ],
+      "knoten": 938761,
+      "loesungen": 1564,
+      "optionen": 1846,
+      "treffer": [
+       [
+        0,
+        228
+       ],
+       [
+        2,
+        782
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 120,
+     "selbstsymmetrisch": 20,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFPPPVVVYYYY/LFFPPVZZWWYT/LFXUUVZWWTTT/LXXXUZZWNNNT/LLXUUIIIIINN",
+        false
+       ],
+       [
+        "LLXUUIIIIINN/LXXXUZZWNNNT/LFXUUVZWWTTT/LFFPPVZZWWYT/FFPPPVVVYYYY",
+        false
+       ],
+       [
+        "YYYYVVVPPPFF/TYWWZZVPPFFL/TTTWWZVUUXFL/TNNNWZZUXXXL/NNIIIIIUUXLL",
+        true
+       ],
+       [
+        "NNIIIIIUUXLL/TNNNWZZUXXXL/TTTWWZVUUXFL/TYWWZZVPPFFL/YYYYVVVPPPFF",
+        true
+       ]
+      ],
+      "knoten": 698171,
+      "loesungen": 1100,
+      "optionen": 1851,
+      "treffer": [
+       [
+        1,
+        920
+       ],
+       [
+        2,
+        90
+       ]
+      ]
+     }
+    },
+    "U": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        false
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        false
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        false
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        false
+       ]
+      ],
+      "knoten": 852664,
+      "loesungen": 1050,
+      "optionen": 1830,
+      "treffer": [
+       [
+        0,
+        485
+       ],
+       [
+        2,
+        525
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 146,
+     "selbstsymmetrisch": 22,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFYYYYIIIIIT/LFFYNNNUUTTT/LFXNNWZZUVPT/LXXXWWZUUVPP/LLXWWZZVVVPP",
+        false
+       ],
+       [
+        "LLXWWZZVVVPP/LXXXWWZUUVPP/LFXNNWZZUVPT/LFFYNNNUUTTT/FFYYYYIIIIIT",
+        false
+       ],
+       [
+        "TIIIIIYYYYFF/TTTUUNNNYFFL/TPVUZZWNNXFL/PPVUUZWWXXXL/PPVVVZZWWXLL",
+        true
+       ],
+       [
+        "PPVVVZZWWXLL/PPVUUZWWXXXL/TPVUZZWNNXFL/TTTUUNNNYFFL/TIIIIIYYYYFF",
+        true
+       ]
+      ],
+      "knoten": 723612,
+      "loesungen": 1083,
+      "optionen": 1832,
+      "treffer": [
+       [
+        1,
+        937
+       ],
+       [
+        2,
+        73
+       ]
+      ]
+     }
+    },
+    "V": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        false
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        false
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        true
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        false
+       ]
+      ],
+      "knoten": 871975,
+      "loesungen": 1010,
+      "optionen": 1846,
+      "treffer": [
+       [
+        1,
+        1010
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 120,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        true
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        false
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        false
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        false
+       ]
+      ],
+      "knoten": 868743,
+      "loesungen": 1010,
+      "optionen": 1846,
+      "treffer": [
+       [
+        1,
+        1010
+       ]
+      ]
+     }
+    },
+    "W": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        false
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        false
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        true
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        false
+       ]
+      ],
+      "knoten": 632238,
+      "loesungen": 1010,
+      "optionen": 1846,
+      "treffer": [
+       [
+        1,
+        1010
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 120,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        false
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        false
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        true
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        false
+       ]
+      ],
+      "knoten": 627207,
+      "loesungen": 1010,
+      "optionen": 1846,
+      "treffer": [
+       [
+        1,
+        1010
+       ]
+      ]
+     }
+    },
+    "X": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        true
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        true
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        true
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        true
+       ]
+      ],
+      "knoten": 2257139,
+      "loesungen": 4040,
+      "optionen": 1936,
+      "treffer": [
+       [
+        4,
+        1010
+       ]
+      ]
+     },
+     "lagen": 1,
+     "legungen": 30,
+     "selbstsymmetrisch": 10,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLLLPPPWWNNN/LXFFPPWWNNZZ/XXXFFYWTTTZV/UXUFYYYYTZZV/UUUIIIIITVVV",
+        true
+       ],
+       [
+        "UUUIIIIITVVV/UXUFYYYYTZZV/XXXFFYWTTTZV/LXFFPPWWNNZZ/LLLLPPPWWNNN",
+        true
+       ],
+       [
+        "NNNWWPPPLLLL/ZZNNWWPPFFXL/VZTTTWYFFXXX/VZZTYYYYFUXU/VVVTIIIIIUUU",
+        false
+       ],
+       [
+        "VVVTIIIIIUUU/VZZTYYYYFUXU/VZTTTWYFFXXX/ZZNNWWPPFFXL/NNNWWPPPLLLL",
+        false
+       ]
+      ],
+      "knoten": 731393,
+      "loesungen": 1308,
+      "optionen": 1916,
+      "treffer": [
+       [
+        1,
+        712
+       ],
+       [
+        2,
+        298
+       ]
+      ]
+     }
+    },
+    "Y": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        false
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        false
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        false
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        false
+       ]
+      ],
+      "knoten": 655809,
+      "loesungen": 871,
+      "optionen": 1740,
+      "treffer": [
+       [
+        0,
+        139
+       ],
+       [
+        1,
+        871
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 232,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        false
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        false
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        false
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        true
+       ]
+      ],
+      "knoten": 678893,
+      "loesungen": 1010,
+      "optionen": 1762,
+      "treffer": [
+       [
+        1,
+        1010
+       ]
+      ]
+     }
+    },
+    "Z": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        false
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        true
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        true
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        false
+       ]
+      ],
+      "knoten": 893157,
+      "loesungen": 1424,
+      "optionen": 1846,
+      "treffer": [
+       [
+        0,
+        298
+       ],
+       [
+        2,
+        712
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 120,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "FFIIIIINNNZZ/LFFVVVNNWWZY/LFXUUVTWWZZY/LXXXUVTWPPYY/LLXUUTTTPPPY",
+        false
+       ],
+       [
+        "LLXUUTTTPPPY/LXXXUVTWPPYY/LFXUUVTWWZZY/LFFVVVNNWWZY/FFIIIIINNNZZ",
+        false
+       ],
+       [
+        "ZZNNNIIIIIFF/YZWWNNVVVFFL/YZZWWTVUUXFL/YYPPWTVUXXXL/YPPPTTTUUXLL",
+        true
+       ],
+       [
+        "YPPPTTTUUXLL/YYPPWTVUXXXL/YZZWWTVUUXFL/YZWWNNVVVFFL/ZZNNNIIIIIFF",
+        false
+       ]
+      ],
+      "knoten": 667493,
+      "loesungen": 1010,
+      "optionen": 1846,
+      "treffer": [
+       [
+        1,
+        1010
+       ]
+      ]
+     }
+    }
+   },
+   "x_regeln": {
+    "viertel": {
+     "bedingung": false,
+     "beispiel": [
+      [
+       "LLLLPPPWWNNN/LXFFPPWWNNZZ/XXXFFYWTTTZV/UXUFYYYYTZZV/UUUIIIIITVVV",
+       true
+      ],
+      [
+       "UUUIIIIITVVV/UXUFYYYYTZZV/XXXFFYWTTTZV/LXFFPPWWNNZZ/LLLLPPPWWNNN",
+       true
+      ],
+      [
+       "NNNWWPPPLLLL/ZZNNWWPPFFXL/VZTTTWYFFXXX/VZZTYYYYFUXU/VVVTIIIIIUUU",
+       false
+      ],
+      [
+       "VVVTIIIIIUUU/VZZTYYYYFUXU/VZTTTWYFFXXX/ZZNNWWPPFFXL/NNNWWPPPLLLL",
+       false
+      ]
+     ],
+     "knoten": 731393,
+     "loesungen": 1308,
+     "optionen": 1916,
+     "treffer": [
+      [
+       1,
+       712
+      ],
+      [
+       2,
+       298
+      ]
+     ]
+    }
+   }
+  },
+  "8x8m": {
+   "bahnen": 65,
+   "bahngroessen": [
+    8
+   ],
+   "beispiel_ohne": [
+    [
+     "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+     true
+    ],
+    [
+     "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+     true
+    ],
+    [
+     "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+     true
+    ],
+    [
+     "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+     true
+    ],
+    [
+     "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+     true
+    ],
+    [
+     "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+     true
+    ],
+    [
+     "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+     true
+    ],
+    [
+     "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+     true
+    ]
+   ],
+   "gruppe": 8,
+   "knoten": 289326,
+   "loesungen": 520,
+   "optionen": 1568,
+   "symmetrien": [
+    "Identität",
+    "oben und unten gespiegelt",
+    "links und rechts gespiegelt",
+    "um 180° gedreht",
+    "an der Hauptdiagonale gespiegelt",
+    "um 90° gedreht (nach rechts)",
+    "um 90° gedreht (nach links)",
+    "an der Nebendiagonale gespiegelt"
+   ],
+   "teile": {
+    "F": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        true
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 117398,
+      "loesungen": 65,
+      "optionen": 1400,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 192,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        true
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 117712,
+      "loesungen": 65,
+      "optionen": 1400,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     }
+    },
+    "I": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        true
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        true
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        true
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        true
+       ]
+      ],
+      "knoten": 225387,
+      "loesungen": 260,
+      "optionen": 1544,
+      "treffer": [
+       [
+        4,
+        65
+       ]
+      ]
+     },
+     "lagen": 2,
+     "legungen": 48,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        true
+       ]
+      ],
+      "knoten": 56665,
+      "loesungen": 65,
+      "optionen": 1526,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     }
+    },
+    "L": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        true
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 96880,
+      "loesungen": 65,
+      "optionen": 1407,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 184,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        true
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 96870,
+      "loesungen": 65,
+      "optionen": 1407,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     }
+    },
+    "N": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        true
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 119465,
+      "loesungen": 65,
+      "optionen": 1407,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 184,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        true
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 119496,
+      "loesungen": 65,
+      "optionen": 1407,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     }
+    },
+    "P": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        true
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 68002,
+      "loesungen": 65,
+      "optionen": 1351,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 248,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        true
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 48202,
+      "loesungen": 65,
+      "optionen": 1351,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     }
+    },
+    "T": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        true
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        true
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 157049,
+      "loesungen": 130,
+      "optionen": 1496,
+      "treffer": [
+       [
+        2,
+        65
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 96,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        true
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 78417,
+      "loesungen": 65,
+      "optionen": 1484,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     }
+    },
+    "U": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        true
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        true
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 117949,
+      "loesungen": 130,
+      "optionen": 1478,
+      "treffer": [
+       [
+        2,
+        65
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 120,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        true
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 80840,
+      "loesungen": 65,
+      "optionen": 1463,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     }
+    },
+    "V": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        true
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        true
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 163707,
+      "loesungen": 130,
+      "optionen": 1496,
+      "treffer": [
+       [
+        2,
+        65
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 96,
+     "selbstsymmetrisch": 16,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFWWTTTI/YFFWWTNI/YFZZWTNI/YYZ..NNI/YZZ..NXI/VLLLLXXX/VLPPPUXU/VVVPPUUU",
+        false
+       ],
+       [
+        "VVVPPUUU/VLPPPUXU/VLLLLXXX/YZZ..NXI/YYZ..NNI/YFZZWTNI/YFFWWTNI/FFWWTTTI",
+        true
+       ],
+       [
+        "ITTTWWFF/INTWWFFY/INTWZZFY/INN..ZYY/IXN..ZZY/XXXLLLLV/UXUPPPLV/UUUPPVVV",
+        false
+       ],
+       [
+        "UUUPPVVV/UXUPPPLV/XXXLLLLV/IXN..ZZY/INN..ZYY/INTWZZFY/INTWWFFY/ITTTWWFF",
+        false
+       ],
+       [
+        "FYYYYVVV/FFFYZLLV/WFZZZLPV/WWZ..LPP/TWW..LPP/TTTNNXUU/TNNNXXXU/IIIIIXUU",
+        false
+       ],
+       [
+        "VVVYYYYF/VLLZYFFF/VPLZZZFW/PPL..ZWW/PPL..WWT/UUXNNTTT/UXXXNNNT/UUXIIIII",
+        true
+       ],
+       [
+        "IIIIIXUU/TNNNXXXU/TTTNNXUU/TWW..LPP/WWZ..LPP/WFZZZLPV/FFFYZLLV/FYYYYVVV",
+        false
+       ],
+       [
+        "UUXIIIII/UXXXNNNT/UUXNNTTT/PPL..WWT/PPL..ZWW/VPLZZZFW/VLLZYFFF/VVVYYYYF",
+        false
+       ]
+      ],
+      "knoten": 107174,
+      "loesungen": 97,
+      "optionen": 1486,
+      "treffer": [
+       [
+        1,
+        33
+       ],
+       [
+        2,
+        32
+       ]
+      ]
+     }
+    },
+    "W": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        true
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        true
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 143971,
+      "loesungen": 130,
+      "optionen": 1496,
+      "treffer": [
+       [
+        2,
+        65
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 96,
+     "selbstsymmetrisch": 16,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "FFYYYYPP/IFFWYPPP/IFWWTTTN/IWW..TNN/IZZ..TNL/IZVUUXNL/ZZVUXXXL/VVVUUXLL",
+        true
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/IZVUUXNL/IZZ..TNL/IWW..TNN/IFWWTTTN/IFFWYPPP/FFYYYYPP",
+        false
+       ],
+       [
+        "PPYYYYFF/PPPYWFFI/NTTTWWFI/NNT..WWI/LNT..ZZI/LNXUUVZI/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LNXUUVZI/LNT..ZZI/NNT..WWI/NTTTWWFI/PPPYWFFI/PPYYYYFF",
+        false
+       ],
+       [
+        "FIIIIIZV/FFFWZZZV/YFWWZVVV/YWW..UUU/YYT..UXU/YPTTTXXX/PPTNNNXL/PPNNLLLL",
+        true
+       ],
+       [
+        "VZIIIIIF/VZZZWFFF/VVVZWWFY/UUU..WWY/UXU..TYY/XXXTTTPY/LXNNNTPP/LLLLNNPP",
+        false
+       ],
+       [
+        "PPNNLLLL/PPTNNNXL/YPTTTXXX/YYT..UXU/YWW..UUU/YFWWZVVV/FFFWZZZV/FIIIIIZV",
+        false
+       ],
+       [
+        "LLLLNNPP/LXNNNTPP/XXXTTTPY/UXU..TYY/UUU..WWY/VVVZWWFY/VZZZWFFF/VZIIIIIF",
+        false
+       ]
+      ],
+      "knoten": 77728,
+      "loesungen": 70,
+      "optionen": 1486,
+      "treffer": [
+       [
+        1,
+        60
+       ],
+       [
+        2,
+        5
+       ]
+      ]
+     }
+    },
+    "X": {
+     "beispiel_selbstsymmetrisch": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        true
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        true
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        true
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        true
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        true
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        true
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        true
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        true
+       ]
+      ],
+      "knoten": 289326,
+      "loesungen": 520,
+      "optionen": 1568,
+      "treffer": [
+       [
+        8,
+        65
+       ]
+      ]
+     },
+     "lagen": 1,
+     "legungen": 24,
+     "selbstsymmetrisch": 8,
+     "vertreter": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "IIIIIFNL/UUXFFFNL/UXXXFNNL/UUX..NLL/PPP..VVV/TPPWWZZV/TTTYWWZV/TYYYYWZZ",
+        true
+       ],
+       [
+        "TYYYYWZZ/TTTYWWZV/TPPWWZZV/PPP..VVV/UUX..NLL/UXXXFNNL/UUXFFFNL/IIIIIFNL",
+        false
+       ],
+       [
+        "LNFIIIII/LNFFFXUU/LNNFXXXU/LLN..XUU/VVV..PPP/VZZWWPPT/VZWWYTTT/ZZWYYYYT",
+        false
+       ],
+       [
+        "ZZWYYYYT/VZWWYTTT/VZZWWPPT/VVV..PPP/LLN..XUU/LNNFXXXU/LNFFFXUU/LNFIIIII",
+        false
+       ],
+       [
+        "IUUUPTTT/IUXUPPTY/IXXXPPTY/IFX..WYY/IFF..WWY/FFNNVZWW/NNNLVZZZ/LLLLVVVZ",
+        true
+       ],
+       [
+        "TTTPUUUI/YTPPUXUI/YTPPXXXI/YYW..XFI/YWW..FFI/WWZVNNFF/ZZZVLNNN/ZVVVLLLL",
+        false
+       ],
+       [
+        "LLLLVVVZ/NNNLVZZZ/FFNNVZWW/IFF..WWY/IFX..WYY/IXXXPPTY/IUXUPPTY/IUUUPTTT",
+        false
+       ],
+       [
+        "ZVVVLLLL/ZZZVLNNN/WWZVNNFF/YWW..FFI/YYW..XFI/YTPPXXXI/YTPPUXUI/TTTPUUUI",
+        false
+       ]
+      ],
+      "knoten": 49117,
+      "loesungen": 91,
+      "optionen": 1548,
+      "treffer": [
+       [
+        1,
+        39
+       ],
+       [
+        2,
+        26
+       ]
+      ]
+     }
+    },
+    "Y": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        true
+       ]
+      ],
+      "knoten": 112896,
+      "loesungen": 65,
+      "optionen": 1407,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     },
+     "lagen": 8,
+     "legungen": 184,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        true
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 112472,
+      "loesungen": 65,
+      "optionen": 1407,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     }
+    },
+    "Z": {
+     "beispiel_selbstsymmetrisch": null,
+     "lage": {
+      "bedingung": false,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        false
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        true
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        true
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 153199,
+      "loesungen": 130,
+      "optionen": 1496,
+      "treffer": [
+       [
+        2,
+        65
+       ]
+      ]
+     },
+     "lagen": 4,
+     "legungen": 96,
+     "selbstsymmetrisch": 0,
+     "vertreter": {
+      "bedingung": true,
+      "beispiel": [
+       [
+        "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+        false
+       ],
+       [
+        "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+        true
+       ],
+       [
+        "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+        false
+       ],
+       [
+        "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+        false
+       ],
+       [
+        "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+        false
+       ],
+       [
+        "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+        false
+       ],
+       [
+        "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+        false
+       ],
+       [
+        "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+        false
+       ]
+      ],
+      "knoten": 78146,
+      "loesungen": 65,
+      "optionen": 1484,
+      "treffer": [
+       [
+        1,
+        65
+       ]
+      ]
+     }
+    }
+   },
+   "x_regeln": {
+    "achtel": {
+     "bedingung": false,
+     "beispiel": [
+      [
+       "IIIIIFNL/UUXFFFNL/UXXXFNNL/UUX..NLL/PPP..VVV/TPPWWZZV/TTTYWWZV/TYYYYWZZ",
+       true
+      ],
+      [
+       "TYYYYWZZ/TTTYWWZV/TPPWWZZV/PPP..VVV/UUX..NLL/UXXXFNNL/UUXFFFNL/IIIIIFNL",
+       false
+      ],
+      [
+       "LNFIIIII/LNFFFXUU/LNNFXXXU/LLN..XUU/VVV..PPP/VZZWWPPT/VZWWYTTT/ZZWYYYYT",
+       false
+      ],
+      [
+       "ZZWYYYYT/VZWWYTTT/VZZWWPPT/VVV..PPP/LLN..XUU/LNNFXXXU/LNFFFXUU/LNFIIIII",
+       false
+      ],
+      [
+       "IUUUPTTT/IUXUPPTY/IXXXPPTY/IFX..WYY/IFF..WWY/FFNNVZWW/NNNLVZZZ/LLLLVVVZ",
+       true
+      ],
+      [
+       "TTTPUUUI/YTPPUXUI/YTPPXXXI/YYW..XFI/YWW..FFI/WWZVNNFF/ZZZVLNNN/ZVVVLLLL",
+       false
+      ],
+      [
+       "LLLLVVVZ/NNNLVZZZ/FFNNVZWW/IFF..WWY/IFX..WYY/IXXXPPTY/IUXUPPTY/IUUUPTTT",
+       false
+      ],
+      [
+       "ZVVVLLLL/ZZZVLNNN/WWZVNNFF/YWW..FFI/YYW..XFI/YTPPXXXI/YTPPUXUI/TTTPUUUI",
+       false
+      ]
+     ],
+     "knoten": 49117,
+     "loesungen": 91,
+     "optionen": 1548,
+     "treffer": [
+      [
+       1,
+       39
+      ],
+      [
+       2,
+       26
+      ]
+     ]
+    },
+    "viertel": {
+     "bedingung": false,
+     "beispiel": [
+      [
+       "LLLLFYPP/LXFFFYPP/XXXFYYPI/UXU..YWI/UUU..WWI/VVVZWWTI/VZZZNNTI/VZNNNTTT",
+       true
+      ],
+      [
+       "VZNNNTTT/VZZZNNTI/VVVZWWTI/UUU..WWI/UXU..YWI/XXXFYYPI/LXFFFYPP/LLLLFYPP",
+       false
+      ],
+      [
+       "PPYFLLLL/PPYFFFXL/IPYYFXXX/IWY..UXU/IWW..UUU/ITWWZVVV/ITNNZZZV/TTTNNNZV",
+       false
+      ],
+      [
+       "TTTNNNZV/ITNNZZZV/ITWWZVVV/IWW..UUU/IWY..UXU/IPYYFXXX/PPYFFFXL/PPYFLLLL",
+       false
+      ],
+      [
+       "LLXUUVVV/LXXXUVZZ/LFXUUVZN/LFF..ZZN/FFY..WNN/YYYYWWNT/PPPWWTTT/PPIIIIIT",
+       true
+      ],
+      [
+       "VVVUUXLL/ZZVUXXXL/NZVUUXFL/NZZ..FFL/NNW..YFF/TNWWYYYY/TTTWWPPP/TIIIIIPP",
+       false
+      ],
+      [
+       "PPIIIIIT/PPPWWTTT/YYYYWWNT/FFY..WNN/LFF..ZZN/LFXUUVZN/LXXXUVZZ/LLXUUVVV",
+       false
+      ],
+      [
+       "TIIIIIPP/TTTWWPPP/TNWWYYYY/NNW..YFF/NZZ..FFL/NZVUUXFL/ZZVUXXXL/VVVUUXLL",
+       false
+      ]
+     ],
+     "knoten": 72438,
+     "loesungen": 130,
+     "optionen": 1550,
+     "treffer": [
+      [
+       2,
+       65
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "bruecke": [
+  {
+   "alle_primaer": {
+    "abgebrochen": false,
+    "knoten": 32575,
+    "loesungen": 8,
+    "menge_gleich": true
+   },
+   "felder_sekundaer": {
+    "abgebrochen": true,
+    "knoten": 20000000,
+    "loesungen": 0,
+    "menge_gleich": null
+   },
+   "gestrichen": false,
+   "optionen": 1236,
+   "teile_sekundaer": {
+    "abgebrochen": false,
+    "knoten": 62248,
+    "loesungen": 8,
+    "menge_gleich": true
+   },
+   "v_fest": false
+  },
+  {
+   "alle_primaer": {
+    "abgebrochen": false,
+    "knoten": 4750,
+    "loesungen": 8,
+    "menge_gleich": true
+   },
+   "felder_sekundaer": {
+    "abgebrochen": false,
+    "knoten": 44872,
+    "loesungen": 8,
+    "menge_gleich": true
+   },
+   "gestrichen": true,
+   "optionen": 728,
+   "teile_sekundaer": {
+    "abgebrochen": false,
+    "knoten": 40349,
+    "loesungen": 8,
+    "menge_gleich": true
+   },
+   "v_fest": false
+  },
+  {
+   "alle_primaer": {
+    "abgebrochen": false,
+    "knoten": 21802,
+    "loesungen": 2,
+    "menge_gleich": true
+   },
+   "felder_sekundaer": {
+    "abgebrochen": true,
+    "knoten": 20000000,
+    "loesungen": 0,
+    "menge_gleich": null
+   },
+   "gestrichen": false,
+   "optionen": 1182,
+   "teile_sekundaer": {
+    "abgebrochen": false,
+    "knoten": 27292,
+    "loesungen": 2,
+    "menge_gleich": true
+   },
+   "v_fest": true
+  },
+  {
+   "alle_primaer": {
+    "abgebrochen": false,
+    "knoten": 1258,
+    "loesungen": 2,
+    "menge_gleich": true
+   },
+   "felder_sekundaer": {
+    "abgebrochen": false,
+    "knoten": 11617,
+    "loesungen": 2,
+    "menge_gleich": true
+   },
+   "gestrichen": true,
+   "optionen": 716,
+   "teile_sekundaer": {
+    "abgebrochen": false,
+    "knoten": 19527,
+    "loesungen": 2,
+    "menge_gleich": true
+   },
+   "v_fest": true
+  }
+ ],
+ "drei_wahlen": {
+  "3x20": {
+   "beide": {
+    "fest": 27587,
+    "kleinste": 1162,
+    "nur_felder": 23296
+   },
+   "geometrisch": {
+    "fest": 27808,
+    "kleinste": 1258,
+    "nur_felder": 19527
+   },
+   "keine": {
+    "fest": 39046,
+    "kleinste": 21802,
+    "nur_felder": 27292
+   },
+   "voraus": {
+    "fest": 37212,
+    "kleinste": 32605,
+    "nur_felder": 36005
+   }
+  },
+  "4x15": {
+   "beide": {
+    "fest": 732655,
+    "kleinste": 242951,
+    "nur_felder": 482307
+   },
+   "geometrisch": {
+    "fest": 761210,
+    "kleinste": 258701,
+    "nur_felder": 448077
+   },
+   "keine": {
+    "fest": 834419,
+    "kleinste": 380445,
+    "nur_felder": 458066
+   },
+   "voraus": {
+    "fest": 741118,
+    "kleinste": 264427,
+    "nur_felder": 502319
+   }
+  }
+ },
+ "gegenprobe": {
+  "aufgaben": 600,
+  "lage_mit": 444,
+  "lage_mit_richtig": 444,
+  "lage_ohne": 2304,
+  "lage_ohne_anzahl": 99,
+  "vertreter_mit": 1338,
+  "vertreter_mit_richtig": 1338,
+  "vertreter_ohne": 1410,
+  "vertreter_ohne_anzahl": 460
+ },
+ "quelle": [
+  {
+   "gestrichen": false,
+   "knoten_mit_wurzel": 32644,
+   "modell": "alle_primaer",
+   "v_fest": false
+  },
+  {
+   "gestrichen": false,
+   "knoten_mit_wurzel": 61851,
+   "modell": "teile_sekundaer",
+   "v_fest": false
+  },
+  {
+   "gestrichen": false,
+   "knoten_mit_wurzel": 21805,
+   "modell": "alle_primaer",
+   "v_fest": true
+  },
+  {
+   "gestrichen": true,
+   "knoten_mit_wurzel": 1243,
+   "modell": "alle_primaer",
+   "v_fest": true
+  },
+  {
+   "gestrichen": true,
+   "knoten_mit_wurzel": 19306,
+   "modell": "teile_sekundaer",
+   "v_fest": true
+  }
+ ],
+ "streichen": {
+  "2x3": {
+   "beide_einzeln": 4,
+   "nur_geometrisch": 0,
+   "nur_voraus": 0,
+   "regeln": {
+    "beide": {
+     "knoten": 4,
+     "loesungen": 2,
+     "menge_gleich": true,
+     "optionen": 4,
+     "runden": 1
+    },
+    "geometrisch": {
+     "knoten": 4,
+     "loesungen": 2,
+     "menge_gleich": true,
+     "optionen": 4,
+     "runden": 0
+    },
+    "keine": {
+     "knoten": 5,
+     "loesungen": 2,
+     "menge_gleich": true,
+     "optionen": 8,
+     "runden": 0
+    },
+    "voraus": {
+     "knoten": 4,
+     "loesungen": 2,
+     "menge_gleich": true,
+     "optionen": 4,
+     "runden": 2
+    }
+   }
+  },
+  "3x20": {
+   "beide_einzeln": 143,
+   "nur_geometrisch": 323,
+   "nur_voraus": 36,
+   "regeln": {
+    "beide": {
+     "knoten": 1162,
+     "loesungen": 2,
+     "menge_gleich": true,
+     "optionen": 680,
+     "runden": 2
+    },
+    "geometrisch": {
+     "knoten": 1258,
+     "loesungen": 2,
+     "menge_gleich": true,
+     "optionen": 716,
+     "runden": 0
+    },
+    "keine": {
+     "knoten": 21802,
+     "loesungen": 2,
+     "menge_gleich": true,
+     "optionen": 1182,
+     "runden": 0
+    },
+    "voraus": {
+     "knoten": 32605,
+     "loesungen": 2,
+     "menge_gleich": true,
+     "optionen": 1003,
+     "runden": 3
+    }
+   }
+  },
+  "4x15": {
+   "beide_einzeln": 135,
+   "nur_geometrisch": 108,
+   "nur_voraus": 36,
+   "regeln": {
+    "beide": {
+     "knoten": 242951,
+     "loesungen": 368,
+     "menge_gleich": true,
+     "optionen": 1339,
+     "runden": 3
+    },
+    "geometrisch": {
+     "knoten": 258701,
+     "loesungen": 368,
+     "menge_gleich": true,
+     "optionen": 1375,
+     "runden": 0
+    },
+    "keine": {
+     "knoten": 380445,
+     "loesungen": 368,
+     "menge_gleich": true,
+     "optionen": 1618,
+     "runden": 0
+    },
+    "voraus": {
+     "knoten": 264427,
+     "loesungen": 368,
+     "menge_gleich": true,
+     "optionen": 1447,
+     "runden": 3
+    }
+   }
+  },
+  "5x12": {
+   "beide_einzeln": 127,
+   "nur_geometrisch": 0,
+   "nur_voraus": 41,
+   "regeln": {
+    "beide": {
+     "knoten": 646428,
+     "loesungen": 1010,
+     "menge_gleich": true,
+     "optionen": 1678,
+     "runden": 2
+    },
+    "geometrisch": {
+     "knoten": 674979,
+     "loesungen": 1010,
+     "menge_gleich": true,
+     "optionen": 1719,
+     "runden": 0
+    },
+    "keine": {
+     "knoten": 871975,
+     "loesungen": 1010,
+     "menge_gleich": true,
+     "optionen": 1846,
+     "runden": 0
+    },
+    "voraus": {
+     "knoten": 646428,
+     "loesungen": 1010,
+     "menge_gleich": true,
+     "optionen": 1678,
+     "runden": 2
+    }
+   }
+  },
+  "6x10": {
+   "beide_einzeln": 125,
+   "nur_geometrisch": 0,
+   "nur_voraus": 46,
+   "regeln": {
+    "beide": {
+     "knoten": 1145879,
+     "loesungen": 2339,
+     "menge_gleich": true,
+     "optionen": 1789,
+     "runden": 2
+    },
+    "geometrisch": {
+     "knoten": 1166840,
+     "loesungen": 2339,
+     "menge_gleich": true,
+     "optionen": 1835,
+     "runden": 0
+    },
+    "keine": {
+     "knoten": 1625066,
+     "loesungen": 2339,
+     "menge_gleich": true,
+     "optionen": 1960,
+     "runden": 0
+    },
+    "voraus": {
+     "knoten": 1145879,
+     "loesungen": 2339,
+     "menge_gleich": true,
+     "optionen": 1789,
+     "runden": 2
+    }
+   }
+  }
+ }
+}
