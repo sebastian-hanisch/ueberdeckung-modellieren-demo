@@ -1,7 +1,6 @@
 # Modellieren: Was kommt in die Matrix? – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-ueberdeckung-modellieren-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-ueberdeckung-modellieren-demo.streamlit.app/)**
 
 Konzept-Demo der Reihe „Exakte Überdeckung und Dancing Links“ für die Website „Sebastian Hanisch – Operations Research und Machine Learning“. Sie setzt an der Wurzel [algorithmus-x-demo](https://github.com/sebastian-hanisch/algorithmus-x-demo) und an [item-wahl-demo](https://github.com/sebastian-hanisch/item-wahl-demo) an: Dort ist die Matrix gegeben und gedreht wird die Wahl des Items; hier bleibt die Wahlregel fest, und gedreht wird, **was in der Matrix steht**. Auf denselben Modellen bauen [ueberdeckung-merken-demo](https://github.com/sebastian-hanisch/ueberdeckung-merken-demo), [ueberdeckung-farben-demo](https://github.com/sebastian-hanisch/ueberdeckung-farben-demo) und [ueberdeckung-vielfachheiten-demo](https://github.com/sebastian-hanisch/ueberdeckung-vielfachheiten-demo) auf.
 
